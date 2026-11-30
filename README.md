@@ -1,62 +1,65 @@
-# Hi, I'm Amirkhan 👋
+# Hi, I'm Amirkhan
 
-**Junior Developer | Python • Telegram Bots | AI-assisted development**
+**Junior Developer — Python, Telegram Bots & Modern Web Apps**
 
-I build practical projects, learn by shipping working products, and use AI tools to speed up development, debugging and iteration.
+I build practical products for real businesses: responsive web apps with online menus and ordering flows, as well as backend-driven Telegram bots with databases, queues, and admin panels.
 
-I am currently studying software development and looking for **internship / junior developer opportunities** where I can grow through real tasks and real products.
-
-## 🚀 Featured projects
-
-### [Celine Booking Bot](https://github.com/SummerTime2025/celine-booking-bot)
-Telegram booking system created as a real-world beauty salon business demo.
-
-- service → master → date → time → client details
-- SQLite booking storage
-- double-booking protection
-- booking history and cancellation
-- administrator notifications and commands
-
-**Stack:** Python, aiogram 3, SQLite, asyncio
-
-### [Telegram Media Bot](https://github.com/SummerTime2025/telegram-media-bot-github)
-Telegram bot for processing YouTube and TikTok media links with queues, limits, caching and media conversion.
-
-- YouTube / TikTok support
-- bounded download queue
-- SQLite storage and cache
-- rate limits and daily quotas
-- FFmpeg media processing
-- admin / premium features
-- automated tests and CI
-
-**Stack:** Python, aiogram 3, SQLite, yt-dlp, FFmpeg, asyncio
-
-## 🧠 How I work
-
-I use an **AI-assisted development** workflow. AI helps me implement and debug faster, but I stay responsible for:
-
-- understanding the task and requirements
-- deciding what the product should do
-- testing real user flows
-- finding and fixing problems
-- integrating components into a working result
-- learning the code I ship instead of treating generated code as magic
-
-## 📚 Currently learning
-
-- JavaScript / TypeScript
-- React
-- REST APIs
-- SQL / PostgreSQL
-- Git and GitHub workflow
-- backend fundamentals
-- technical English
-
-## 🎯 Current goal
-
-Build stronger full-stack projects, gain my first commercial development experience, and grow from Junior into a developer who can take a real problem and turn it into a working product.
+Focused on shipping clean, working software from idea to deployment. Open to **Junior / Internship roles** and **freelance projects**.
 
 ---
 
-📌 **Open to internship and Junior Developer opportunities.**
+## Featured Projects
+
+### Web Applications
+
+#### [Echte Doner — Interactive Web App & QR Menu](https://echte-doner.vercel.app/) · `Live Demo`
+Mobile-first editorial web app and digital menu built for a Berlin-style street food brand.
+- Interactive hero dish switcher, custom dish configurator (size, sauces, add-ons)
+- Cart drawer with pickup / delivery / dine-in flows and instant WhatsApp order checkout
+- Live opening-hours status and print-ready QR table-tent generator
+- **Stack:** React, Vite, Tailwind CSS, Vercel
+
+#### [Tochka Kofe — Coffee Shop Web App & Pre-Order](https://tochka-kofe.vercel.app/) · `Live Demo`
+Digital menu and pre-order web app for a local specialty coffee shop.
+- Live search, category & dietary filters, and drink configurator (volume, alternative milk, syrups)
+- One-tap WhatsApp pre-order checkout and printable QR menu layout
+- **Stack:** React, Vite, Tailwind CSS, Vercel
+
+### Python & Telegram Bots
+
+#### [Celine Booking Bot](https://github.com/SummerTime2025/celine-booking-bot) · `GitHub`
+Automated Telegram booking system designed as a real-world beauty salon workflow.
+- End-to-end booking flow: service → specialist → date → time → client confirmation
+- SQLite persistence with double-booking protection, booking history, and cancellation
+- Admin notifications and management commands
+- **Stack:** Python, aiogram 3, SQLite, asyncio
+
+#### [Telegram Media Bot](https://github.com/SummerTime2025/telegram-media-bot-github) · `GitHub`
+High-reliability bot for downloading and converting YouTube and TikTok media links.
+- Bounded download queue, SQLite caching, rate limits, and daily user quotas
+- Media conversion pipeline with `yt-dlp` and `FFmpeg`
+- Admin / premium access controls, automated tests, and CI pipeline
+- **Stack:** Python, aiogram 3, SQLite, yt-dlp, FFmpeg, asyncio
+
+---
+
+## Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Backend & Bots** | Python, aiogram 3, asyncio, SQLite, REST APIs, FFmpeg |
+| **Frontend** | React, JavaScript, Vite, Tailwind CSS, HTML5 / CSS3 |
+| **Tools & Deploy** | Git, GitHub Actions (CI), Vercel, Linux |
+
+## Currently Focused On
+
+- Deepening TypeScript, React architecture, and backend integration (PostgreSQL & REST APIs)
+- Building commercial-grade web interfaces and automation bots for local businesses
+- Growing through production tasks in a strong engineering team
+
+---
+
+## Contact
+
+- **Telegram:** [@your_username](https://t.me/your_username)
+- **Email:** your.email@example.com
