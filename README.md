@@ -59,7 +59,3 @@ High-reliability bot for downloading and converting YouTube and TikTok media lin
 
 ---
 
-## Contact
-
-- **Telegram:** [@your_username](https://t.me/your_username)
-- **Email:** your.email@example.com
